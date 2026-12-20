@@ -7,6 +7,7 @@ import {extname} from 'node:path'
 import config from '../vite.config.js'
 export const siteHeaders={
   ...config.preview.headers,
+  'Content-Security-Policy':config.preview.headers['Content-Security-Policy']+"; media-src 'self' blob:",
   'X-Frame-Options':'DENY',
   'Cross-Origin-Opener-Policy':'same-origin',
   'Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=(), usb=()',

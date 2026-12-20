@@ -99,6 +99,26 @@ try{
   await p.click('button[data-time="136"]')
   await p.waitForFunction(()=>document.querySelector('video').currentTime>=136)
   console.log('Pitch page passed · actual playback, chapter seeking, two 21-cue tracks and byte ranges')
+  // Match an origin that ignores the Range header, as observed on Pages.
+  let fullResponses=0
+  const movie=await readFile('site/Canary.mp4')
+  await p.route('**/Canary.mp4',async route=>{
+    fullResponses++
+    await route.fulfill({status:200,contentType:'video/mp4',body:movie})
+  })
+  await p.reload()
+  await p.evaluate(()=>{for(const t of document.querySelector('video').textTracks)t.mode='hidden'})
+  for(const at of [88,136,16]){
+    await p.click('button[data-time="'+at+'"]')
+    await p.waitForFunction(s=>{
+      const v=document.querySelector('video')
+      return v.currentSrc.startsWith('blob:')&&!v.paused&&!v.seeking&&v.readyState>=2&&
+        v.currentTime>s&&v.currentTime<s+3&&[...v.textTracks].every(t=>t.cues?.length===21)
+    },at)
+  }
+  assert.equal(fullResponses,1)
+  await p.unroute('**/Canary.mp4')
+  console.log('Full-file host passed · one MP4 response, forward and backward chapter playback with captions')
   await p.click('header a:last-child')
   await state('review')
   assert.deepEqual(await save(p,'download'),sample)

@@ -40,7 +40,7 @@ ol{margin:0;padding:0;list-style:none}li{display:grid;grid-template-columns:minm
 <track kind="captions" src="/Canary.en.vtt" srclang="en" label="English">
 <track kind="captions" src="/Canary.zh.vtt" srclang="zh" label="简体中文">
 </video>
-<nav aria-label="Video resources"><span>On-screen English · Optional English and Chinese captions · Music only</span><a href="/Canary.mp4" download>Download MP4 ↓</a></nav>
+<nav aria-label="Video resources"><span id="playback" role="status">On-screen English · Optional English and Chinese captions · Music only</span><a href="/Canary.mp4" download>Download MP4 ↓</a></nav>
 <h2>Jump to a chapter</h2><p>Choose a timestamp to play that part. The walkthrough condenses local processing time.</p>
 <ol>${scenes.map(([title,body],i)=>'<li><button type="button" data-time="'+(8*i)+'"><time>'+timing(8*i).slice(3)+'</time>'+esc(title)+'</button><span>'+esc(body)+'</span></li>').join('\n')}</ol>
 </main><footer><a href="/">Launch signal</a><a href="/source.zip" download>Source · GPLv3 ↓</a><a href="/THIRD-PARTY.txt">Open-source notices</a></footer>
