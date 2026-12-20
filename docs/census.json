@@ -1,0 +1,13 @@
+{
+  "chainId": 97,
+  "fromBlock": 145080101,
+  "toBlock": 145080118,
+  "transferLogs": 4,
+  "candidateAddresses": 4,
+  "positiveNoCode": 1,
+  "positiveWithCode": 1,
+  "zeroBalance": 2,
+  "supplyReconciled": true,
+  "threshold": 3,
+  "reachesThreeNoCodeAddresses": false
+}

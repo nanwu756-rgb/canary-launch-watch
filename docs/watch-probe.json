@@ -1,0 +1,23 @@
+{
+  "mode": "eth_call only, no deployment",
+  "chainId": 97,
+  "height": 149359118,
+  "creationHash": "0xa348209cf007e951dc99d1c2d9821865c27f7f9cbaa31901c86c2adef6792cfa",
+  "bytes": 38367,
+  "responses": [
+    {
+      "endpoint": "https://bsc-testnet-dataseed.bnbchain.org",
+      "hash": "0xdec8a6a95946c82679ec6f1edff7e46ef275553b802d3dd8772c208b56bf5990",
+      "runtime": "0xf24533db4a45acb0c25bf8353e940a986d6e66cb9c28d63711114219e390eb49",
+      "estimatedGas": "7278228",
+      "observedGasPriceWei": "100000000"
+    },
+    {
+      "endpoint": "https://bsc-testnet.publicnode.com",
+      "hash": "0xdec8a6a95946c82679ec6f1edff7e46ef275553b802d3dd8772c208b56bf5990",
+      "runtime": "0xf24533db4a45acb0c25bf8353e940a986d6e66cb9c28d63711114219e390eb49",
+      "estimatedGas": "7278228",
+      "observedGasPriceWei": "100000000"
+    }
+  ]
+}

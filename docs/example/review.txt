@@ -1,0 +1,14 @@
+CANARY / LOCAL SIMULATION / ROUND 1
+Status • Needs human review
+Launch • Moonfin (FIN) / OpenFour
+Domain • claim-moonfin.example
+Sightings • 3 distinct credentials
+Review threshold • 3
+
+Action • Check against the issuer’s published domain list. Do not open the reported link.
+A sighting does not verify harm. No automatic block, publication or enforcement.
+
+Policy pin
+0x8cfe0525ed04e09185df3d9ede262a11e1efafd6b146cc854ca71373148dcaf8
+Log digest
+0x6c98ac0290f1f9790afc7577a272c00c7b0db0029e48ca26c3277cdb96c84795

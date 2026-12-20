@@ -1,0 +1,16 @@
+{
+  "clients": 3,
+  "observers": 1,
+  "distinctCommitments": 3,
+  "submissionRequests": 4,
+  "reportFields": [
+    "host",
+    "proof"
+  ],
+  "accepted": 3,
+  "replayBlocked": true,
+  "verifiedInAllContexts": true,
+  "crossOriginRequests": 0,
+  "firstReceiptPrefix": 1,
+  "latestReceiptPrefix": 3
+}

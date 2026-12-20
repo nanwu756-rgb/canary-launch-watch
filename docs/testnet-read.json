@@ -1,0 +1,16 @@
+{
+  "evidence": "Read-only OpenFour developer-source configuration on BSC testnet",
+  "endpoint": "https://bsc-testnet-dataseed.bnbchain.org",
+  "chainId": 97,
+  "blockNumber": 149351181,
+  "blockHash": "0x3ea4c12942640d46b4dfc4af60029120935fa88348e2cbe11120e7910aae9b3c",
+  "blockTime": "2026-12-19T08:12:32.000Z",
+  "registry": "0xE5014c0616e528B0ABF7CC120A58032c1FbE7060",
+  "core": "0xd6DAC7815A3B007822E0829bcDB3f193041285Db",
+  "tools": "0xdECbE01E91A3c0Abf841d3E32c1587a3b62E38c6",
+  "coreRegistry": "0xE5014c0616e528B0ABF7CC120A58032c1FbE7060",
+  "coreBytecodeHash": "0x124781bc5ba986358f7155287ed3f102fefa10955f1665d795d6c5b5f3cb53f8",
+  "presetId": "1778027615722",
+  "presetActive": true,
+  "presetCount": "3"
+}

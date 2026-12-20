@@ -1,0 +1,45 @@
+{
+  "chainId": 97,
+  "tx": "0x81462b35dab95180db3749d399b5b5be1bc9529e8c8ac542e3ff985432de7bb4",
+  "blockNumber": 149367427,
+  "blockHash": "0x5b477325146d047fbe3c02640d948c219df7f8ed7bd1fbeb925a76058c1470b2",
+  "timestamp": "2026-12-19T10:14:37.000Z",
+  "contract": "0x407d1b672CFC7ca559E23E67608EeF779e59045d",
+  "status": "success",
+  "valueWei": "0",
+  "gasUsed": 7219773,
+  "effectiveGasPriceWei": "100000000",
+  "feeWei": "721977300000000",
+  "feeTBNB": "0.0007219773",
+  "mints": [
+    {
+      "logIndex": 0,
+      "seat": "0x4a759Adf1801d799b714866DE691819C035276fB",
+      "units": 1
+    },
+    {
+      "logIndex": 1,
+      "seat": "0x985b0C78d1eED9e7cDdcE4EB292acaE3972Aa1a4",
+      "units": 1
+    },
+    {
+      "logIndex": 2,
+      "seat": "0x207A995052e023E3a368F28eF4982F194d054697",
+      "units": 1
+    },
+    {
+      "logIndex": 3,
+      "seat": "0xf87C7CA3992992b491cdf82ab231aBa6894219b6",
+      "units": 1
+    },
+    {
+      "logIndex": 4,
+      "seat": "0x34eb92DFFEAF795388E0381629C4289bdcd16971",
+      "units": 1
+    }
+  ],
+  "endpoints": [
+    "https://bsc-testnet-dataseed.bnbchain.org",
+    "https://bsc-testnet.publicnode.com"
+  ]
+}

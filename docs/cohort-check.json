@@ -1,0 +1,20 @@
+{
+  "source": "MORE OpenFour testnet fork",
+  "attribution": "https://www.hackquest.io/projects/MORE",
+  "endpoint": "https://bsc-testnet.publicnode.com",
+  "chainId": 97,
+  "launchRange": [
+    145075102,
+    145085100
+  ],
+  "transferRange": [
+    145079421,
+    145089420
+  ],
+  "blockNumber": 149356018,
+  "blockHash": "0x115823e82117044ac1d5ef58015e598d47e35c9de5174f38ad9a4bc307904e83",
+  "timestamp": "2026-12-19T08:48:51.000Z",
+  "tokens": 8,
+  "coveredByTwoOrFewer": 8,
+  "scope": "Sample only. Contract accounts included. Assumes ordinary ERC-20 supply accounting. No ownership verified."
+}
