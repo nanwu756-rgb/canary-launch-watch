@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf6">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/canary.svg">
+  <title>Canary · Shared watch</title>
+</head>
+<body class="rooms">
+  <header><div class="wrap top">
+    <a href="/room.html" class="brand"><img src="/canary.svg" width="40" height="40" alt="">Canary</a>
+    <nav aria-label="Workspace">
+      <a href="/room.html" aria-current="page">Shared watch</a>
+      <a href="/pilot.html#bsc">Holder pilot</a>
+      <a href="/moderator.html" target="_blank" rel="noopener" id="moderate">Moderator</a>
+    </nav>
+    <div class="tools"><button class="demo" data-action="limits"><span></span>Local relay</button></div>
+  </div></header>
+  <main class="wrap" id="app"></main>
+  <footer class="wrap"><a href="/signal.html">OpenFour signal ↗</a><button data-action="limits">What stays private?</button><a href="/index.html" target="_blank" rel="noopener">Solo demo ↗</a><a href="/THIRD-PARTY.txt" target="_blank" rel="noopener">Open-source notices</a></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status"></div>
+  <script type="module" src="/src/room.js"></script>
+</body>
+</html>

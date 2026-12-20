@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf6">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/canary.svg">
+  <title>Canary · Moderator inbox</title>
+</head>
+<body class="rooms inbox">
+  <header><div class="wrap top">
+    <a href="/room.html" class="brand"><img src="/canary.svg" width="40" height="40" alt="">Canary</a>
+    <nav aria-label="Workspace">
+      <a href="/room.html">Shared watch</a>
+      <a href="/pilot.html#bsc">Holder pilot</a>
+      <a href="/moderator.html" aria-current="page">Moderator</a>
+    </nav>
+    <div class="tools"><button class="demo" id="privacy"><span></span>Drafts only</button></div>
+  </div></header>
+  <main class="wrap">
+    <section class="room-head"><div><div class="eyebrow">COMMUNITY SAFETY</div>
+    <h1>Moderator inbox</h1></div>
+    <div class="toolbar"><button class="text" id="example">Sample case</button>
+    <button class="outline" id="import">Load evidence</button>
+    <button class="primary" id="field">Field receipt</button></div></section>
+    <div id="feedback" role="status" aria-live="polite"></div>
+    <div id="app"><p>Verifying reports…</p></div>
+  </main>
+  <footer class="wrap"><a href="/signal.html">OpenFour signal ↗</a><button id="reset">Clear this casebook</button><a href="/THIRD-PARTY.txt" target="_blank" rel="noopener">Open-source notices</a></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <script type="module" src="/src/moderator.js"></script>
+</body>
+</html>

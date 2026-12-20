@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf6">
+  <meta name="description" content="Canary is a local OpenFour demonstration of anonymous, verifiable claim-link sightings.">
+  <link rel="icon" href="/canary.svg">
+  <title>Canary · Private link watch</title>
+</head>
+<body>
+  <header><div class="wrap top">
+    <a href="#watch" class="brand"><img src="/canary.svg" width="40" height="40" alt="">Canary</a>
+    <nav aria-label="Workspace">
+      <a href="#watch">Watchlist</a>
+      <a href="#proofs">Proof lab</a>
+      <a href="#privacy">Privacy model</a>
+    </nav>
+    <div class="tools"><a class="text" href="http://127.0.0.1:43181/">Rooms ↗</a><button class="demo" data-act="demo"><span></span>Local demo</button>
+    <button class="reset" data-act="reset" aria-label="Reset demo" title="Reset demo">↺</button></div>
+  </div></header>
+  <main class="wrap" id="app"></main>
+  <footer class="wrap"><a href="/signal.html">OpenFour signal ↗</a><a href="/THIRD-PARTY.txt" target="_blank" rel="noopener">Open-source notices</a><button data-act="demo">Synthetic data · Local proofs</button></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Enable JavaScript for local proof generation.</noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

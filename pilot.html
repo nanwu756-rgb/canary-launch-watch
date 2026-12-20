@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf6">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/canary.svg">
+  <title>Canary · Holder pilot</title>
+</head>
+<body class="rooms watch">
+  <header><div class="wrap top">
+    <a href="/room.html" class="brand"><img src="/canary.svg" width="40" height="40" alt="">Canary</a>
+    <nav aria-label="Workspace">
+      <a href="/room.html">Shared watch</a>
+      <a href="/pilot.html" aria-current="page">Holder pilot</a>
+      <a href="/moderator.html#watch" target="_blank" rel="noopener" id="moderate">Moderator</a>
+    </nav>
+    <div class="tools"><button class="demo" id="privacy"><span></span>Local verifier</button></div>
+  </div></header>
+  <main class="wrap" id="app"><section class="room-head"><h2>Checking five enrollment proofs…</h2></section></main>
+  <footer class="wrap"><a href="/signal.html">OpenFour signal ↗</a><button id="help">What stays private?</button><a href="/index.html" target="_blank" rel="noopener">Solo demo ↗</a><a href="/THIRD-PARTY.txt" target="_blank" rel="noopener">Open-source notices</a></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/pilot.js"></script>
+</body>
+</html>
