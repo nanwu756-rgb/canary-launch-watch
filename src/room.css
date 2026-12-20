@@ -1,0 +1,97 @@
+.rooms nav button { font-size:15px; color:var(--muted); font-weight:580 }
+.rooms .hero { padding:32px 40px; margin-bottom:28px }
+.rooms .hero h1 { font-size:clamp(34px,4.1vw,50px) }
+.rooms .hero p { width:540px; max-width:54%; margin-top:12px }
+.rooms .hero .text { margin-top:18px }
+.rooms .grid { grid-template-columns:1fr 1fr; gap:24px }
+.rooms .card .eyebrow { color:var(--accent) }
+.rooms .card>h2 { margin:14px 0 9px }
+.rooms h2 { font-size:24px }
+.rooms .card>p { line-height:1.55; color:var(--muted); font-size:15px }
+.rooms .card .primary { margin-top:18px }
+.rooms .box { background:var(--paper); padding:14px 16px; border-radius:14px; margin-top:18px }
+.roomline,.seat,.badge,.controls,.seat a,.stat { display:flex; align-items:center; gap:10px }
+.roomline,.seat,.controls,.stat { justify-content:space-between }
+.controls { align-items:end; margin-top:23px; flex-wrap:wrap }
+.controls select { border:1px solid var(--line); background:#fff; padding:0 12px; min-height:49px; border-radius:12px; font-weight:610; font-size:15px }
+.controls label { display:grid; gap:6px; font-size:14px; font-weight:660 }
+.controls .primary { flex:1 }
+.badge { display:inline-flex; color:#16573c; background:#e3f4e9; padding:6px 10px; font-size:13px; font-weight:660; border-radius:18px; gap:6px }
+.seat { padding:14px 0; border-bottom:1px solid var(--line); font-size:15px }
+.seat a { color:var(--accent); font-weight:690; margin-left:auto; gap:5px }
+.seat a:hover { text-decoration:underline }
+.seat .outline { min-height:34px; padding:0 10px }
+.room-head { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; padding:34px 0 24px }
+.room-head h1 { font-size:37px; margin-top:6px }
+.room-head p { color:var(--sub); font-size:15px; margin-top:5px }
+.stat { font-size:15px; padding:4px 0; gap:5px; flex-wrap:wrap }
+.stat strong { font-size:16px; letter-spacing:-.02em }
+.rooms .note { line-height:1.45; align-items:start }
+.rooms .note svg { margin-top:1px }
+.rooms .row { padding:13px; margin-top:10px; text-align:left; min-height:65px }
+.rooms .row strong { flex:1; font-size:16px; letter-spacing:-.02em; overflow-wrap:anywhere }
+.rooms .row .score { margin-left:auto; white-space:nowrap }
+.rooms .alert { margin-top:16px }
+.rooms .success { margin-top:16px; display:flex; gap:8px; align-items:start; border-radius:12px; background:#e7f6ed; padding:12px; color:#18563b; font-weight:640; font-size:14px }
+.rooms .mute { font-size:14px; color:var(--sub) }
+.rooms .proof-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:15px }
+.rooms .proof-actions button { flex:1; white-space:nowrap }
+.rooms .key { margin-top:8px; padding:10px 0 }
+.rooms .key code { margin:0 0 0 auto }
+.rooms .results { padding:13px 14px }
+.rooms .divider { margin:18px 0 }
+.rooms .trail { display:flex; align-items:center; gap:7px; margin:16px 0 }
+.rooms .trail i { flex:1; height:8px; border-radius:8px; background:#dfe5de }
+.rooms .trail i.on { background:#329268 }
+.rooms .banner { padding:18px 0; margin-top:16px; display:flex; justify-content:space-between; align-items:center; gap:14px; color:var(--muted); font-size:14px; flex-wrap:wrap }
+.rooms .banner button { color:var(--ink) }
+.rooms dialog { width:min(95%,630px) }
+.rooms .dialog-pair { margin:15px 0 }
+.rooms .smallcap { font-size:12px; color:var(--sub); margin:4px 0 0; overflow-wrap:anywhere }
+@media(max-width:900px) {
+  .rooms .hero { padding:25px }
+  .rooms .grid { gap:15px }
+  .rooms .controls .primary { font-size:15px }
+  .rooms .seat { font-size:13px; gap:5px }
+}
+@media(max-width:760px){
+  .rooms .grid { grid-template-columns:1fr }
+  .rooms nav button { font-size:14px }
+  .rooms .room-head { padding:22px 0 16px }
+  .room-head h1 { font-size:29px }
+  .rooms .hero { margin-bottom:18px }
+  .rooms .hero h1 { font-size:29px }
+  .rooms .hero p { font-size:15px }
+  .rooms h2 { font-size:22px }
+}
+@media(max-width:580px){
+  .rooms .hero { padding:19px 18px 92px; background-size:255px auto }
+  .rooms .hero h1 { font-size:28px }
+  .rooms .hero p { max-width:100%; font-size:14px; margin-top:6px }
+  .rooms .hero .text { margin-top:9px }
+  .rooms .controls { gap:8px }
+  .rooms .controls .primary { padding:0 12px }
+  .rooms .controls select { font-size:14px; padding:0 6px }
+  .rooms .row { gap:8px }
+  .rooms .row strong { font-size:14px }
+  .rooms .row .type { display:none }
+  .rooms .stat,.rooms .stat strong { font-size:14px }
+  .rooms nav a,.rooms nav button { font-size:13px }
+}
+.rooms .grid { align-items:stretch }
+.rooms .card { min-width:0 }
+.rooms .controls { margin-top:28px }
+.rooms .card .controls+.note { line-height:1.6; margin-top:22px }
+.rooms details { margin-top:18px }
+.rooms summary { cursor:pointer; font-weight:650 }
+.rooms dialog .proof-actions .primary { min-height:42px; font-size:15px }
+.rooms dialog .proof-actions button { white-space:normal }
+.device-links { display:flex; flex-wrap:wrap; gap:14px 22px; margin-top:20px }
+.device-links button { color:var(--accent); font-size:14px }
+#report-host { display:block; margin:9px 0 16px; padding:10px; width:100%; border:1px solid var(--line); border-radius:10px; background:#fff }
+.full-pin { display:block; margin:6px 0 12px; font:13px var(--mono); overflow-wrap:anywhere }
+#file-state:not(:empty) { margin:14px 0 }
+.rooms .heading h3 { margin-top:6px }
+.rooms dialog .heading { flex-wrap:wrap }
+
+.rooms a.inbox-link {display:flex;align-items:center;justify-content:center;gap:9px}

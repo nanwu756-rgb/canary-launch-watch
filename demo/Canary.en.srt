@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:08,000
+A claim link lands in a launch chat. Asking who else saw it can expose a wallet or a private message.
+
+2
+00:00:08,000 --> 00:00:16,000
+With four reports, a token page needs proof of just three. The group keeps the full tally. A moderator checks the claim.
+
+3
+00:00:16,000 --> 00:00:24,000
+Tickers can repeat. We check a TokenCreated event from MORE’s OpenFour fork on BSC testnet against a pinned receipt root.
+
+4
+00:00:24,000 --> 00:00:32,000
+Edit the launch vault in a copy. The receipt still decodes, but its path no longer matches the saved root.
+
+5
+00:00:32,000 --> 00:00:40,000
+We deployed WATCH on BSC testnet. Five contract seats hold one test unit each. A single operator controls the credentials.
+
+6
+00:00:40,000 --> 00:00:48,000
+Saved state proofs cover the balances and their controllers. The seats sponsor a reusable test invitation.
+
+7
+00:00:48,000 --> 00:00:56,000
+One browser simulates five new credentials. Four report the fictional link. The fifth passes. No wallet or chain write is needed.
+
+8
+00:00:56,000 --> 00:01:04,000
+All five choices and five confirmations are checked. The group can verify what was included. Its receipt exposes the count.
+
+9
+00:01:04,000 --> 00:01:12,000
+The public card carries three matching proofs even though four reported. Exporting the same receipt again selects the same three.
+
+10
+00:01:12,000 --> 00:01:20,000
+Pin the roster separately. Otherwise a publisher could simply make a different group and supply its own fingerprint.
+
+11
+00:01:20,000 --> 00:01:28,000
+The SDK and a Solidity verifier in memory agree on all thirteen proofs. The card alone cannot prove a complete private log.
+
+12
+00:01:28,000 --> 00:01:36,000
+One click hands the same receipt to a moderator tab. It checks twenty proofs and reproduces the exact public card.
+
+13
+00:01:36,000 --> 00:01:44,000
+Proofs establish a threshold. A moderator still checks the official domains and announcements before drafting a warning.
+
+14
+00:01:44,000 --> 00:01:52,000
+The local draft omits counts and wallet details. It makes no finding of fraud. No warning is posted automatically.
+
+15
+00:01:52,000 --> 00:02:00,000
+Try carrying the same card onto a different token page. The launch context fails, even with perfectly valid votes.
+
+16
+00:02:00,000 --> 00:02:08,000
+A duplicate proof repeats a decision identifier. The reader rejects it before counting a third credential.
+
+17
+00:02:08,000 --> 00:02:16,000
+A second simulation has three or more passes. Hold means there is no review request here. It never labels a link safe.
+
+18
+00:02:16,000 --> 00:02:24,000
+Two readers compare public cards. One credential voted both ways. Each card verifies alone. Together they block the verdict.
+
+19
+00:02:24,000 --> 00:02:32,000
+A hidden second card can escape detection. Comparing both leaks more votes. Credentials cannot prove five independent people.
+
+20
+00:02:32,000 --> 00:02:40,000
+A developer can embed the verifier on a token page. This prototype supports one test launch. There is no hosted Boost integration.
+
+21
+00:02:40,000 --> 00:02:48,000
+Try four simulated reports. Verify three on the token page. Keep the full receipt inside the group.

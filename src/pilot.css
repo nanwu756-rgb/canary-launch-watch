@@ -1,0 +1,29 @@
+.watch .watch-inbox { display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;min-height:44px;flex:1 }
+.watch .inline a.text { text-decoration:none }
+.watch [hidden] { display:none!important }
+.watch .room-head { padding:32px 0 22px }
+.watch .inline,.watch .pilot-tag { display:flex;align-items:center;gap:18px;flex-wrap:wrap }
+.watch .inline .text { color:var(--accent) }
+.pilot-banner { border-radius:22px;background:#ffe16b url(/lookout.svg) right bottom/43% auto no-repeat;padding:27px 36px;margin-bottom:22px }
+.pilot-banner>div { max-width:58% }
+.watch .pilot-tag { font-weight:740;font-size:13px;letter-spacing:.045em;gap:8px }
+.pilot-banner h2 { font-size:clamp(24px,2.6vw,35px);margin:8px 0 6px }
+.pilot-banner p { font-size:16px;line-height:1.5 }
+.pilot-banner .text { margin-top:16px;border-bottom:1px solid;padding-bottom:2px }
+.watch .card .heading { margin:10px 0;flex-wrap:wrap }
+.watch .heading h2 { margin:0 }
+.watch .allocation { margin:16px 0 }
+.allocation>div,.watch-total { display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:10px 0 }
+.allocation>div strong,.watch-total span { margin-left:auto;white-space:nowrap;font-size:14px }
+.allocation code { font-size:14px }
+.allocation .index { color:var(--sub);font-size:12px }
+.watch-total { margin-top:18px;background:var(--paper);padding:14px 16px;border-radius:12px;overflow-wrap:anywhere;border:none }
+.watch .card .primary { margin-top:6px }
+.watch .key { margin-top:20px }
+.watch #status:not(:empty) { margin:0 0 14px }
+.watch .proof-actions button { white-space:normal }
+.watch .card .inline { justify-content:space-between }
+@media(max-width:850px){.watch .card {padding:19px}.watch .allocation code{font-size:12px}.pilot-banner {padding:22px}}
+@media(max-width:600px){.pilot-banner>div{max-width:100%}.pilot-banner {background-size:230px auto;padding:19px 18px 92px}.pilot-banner p{font-size:14px}.watch .room-head {padding:20px 0 14px}.watch .room-head .inline{justify-content:space-between;width:100%}.watch .card .inline {gap:12px}.watch .proof-actions .outline {padding:0 9px}.watch .room-head h1{font-size:30px}}
+
+.watch #toast:not(.show) { visibility:hidden }

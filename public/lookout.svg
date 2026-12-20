@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 254" fill="none">
+<defs>
+<path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z"/>
+<path id="fir" d="M0 0L14-19L6-16L17-32L10-30L21-50L15-48L26-75L36-48L31-50L42-29L35-32L47-15L39-19L52 0Z"/>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)"><circle cx="2" cy="2" r=".85" fill="#213f34" opacity=".35"/></pattern>
+<g id="lens" stroke="#172a23" stroke-width="3.6">
+<path d="M-24-18L6-33Q18-39 31-26Q44-12 35 2L14 26Z" fill="#587061"/>
+<ellipse rx="32" ry="35" fill="#233e34"/>
+<ellipse rx="25" ry="28" fill="#9ed6bd"/>
+<path d="M-18 16Q-12 28 1 27Q26 25 24-4L13-14L-5 1Z" fill="#649e85" stroke="none"/>
+<path d="M-16-6Q-12-18-3-18M4-16l1 1" stroke="#f8fff2" stroke-width="5.3" stroke-linecap="round"/>
+<path d="M-7 21Q3 24 10 18" stroke="#cdeac4" stroke-width="2" stroke-linecap="round"/>
+</g>
+</defs>
+<circle cx="377" cy="151" r="132" fill="#fff7cd"/>
+<g fill="#fff7cd"><path d="M58 133H219Q217 120 189 118Q177 89 139 116Q115 111 107 127Q73 126 58 133M470 86H605Q597 81 584 80Q577 62 557 68Q544 38 513 62Q495 61 492 76Q476 76 470 86"/></g>
+<path fill="#ebba30" d="M4 254L104 229L177 191L204 186L247 158L265 165L328 128L421 182L544 123L566 124L610 104V254Z"/>
+<path fill="#9dab68" d="M88 254L211 201L247 207L383 136L476 176L590 148L610 132V254Z"/>
+<path fill="url(#dots)" d="M80 254L277 193L385 151L520 161L610 107V254Z"/>
+<path fill="#557b5e" d="M204 254L365 200L435 203L571 155L610 151V254Z"/>
+<g fill="#315445"><use href="#fir" transform="translate(119 262) scale(.66)"/><use href="#fir" transform="translate(141 257) scale(.85)"/><use href="#fir" transform="translate(175 258) scale(.58)"/><use href="#fir" transform="translate(500 238) scale(.76)"/><use href="#fir" transform="translate(525 236) scale(1.44)"/><use href="#fir" transform="translate(562 218) scale(1.8)"/></g>
+<g fill="#1c3e33"><use href="#fir" transform="translate(196 259) scale(1.42)"/><use href="#fir" transform="translate(230 273) scale(1.08)"/><use href="#fir" transform="translate(483 257) scale(.95)"/><use href="#fir" transform="translate(517 262) scale(1)"/><use href="#fir" transform="translate(540 267) scale(1.48)"/><use href="#fir" transform="translate(589 277) scale(1.8)"/><path d="M46 260L155 240Q194 237 260 254L413 239L610 199V260Z"/></g>
+<g fill="#1b3027"><use href="#star" transform="translate(217 47)"/><use href="#star" transform="translate(234 31) scale(.48)"/><use href="#star" transform="translate(500 114) scale(.95)"/><use href="#star" transform="translate(523 131) scale(.52)"/><use href="#star" transform="translate(109 181) scale(.55)"/></g>
+<g stroke="#152920" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<!-- A canary keeps watch over the launch. -->
+<path d="M614 254L482 244L401 234L302 237L255 226L292 222L281 209L311 221L406 218L555 220L614 215Z" fill="#8e6536"/>
+<path d="M400 194L391 222M339 197L330 226M320 231Q318 214 329 224Q335 215 336 229Q345 217 346 229M381 229Q380 211 390 222Q397 211 398 226Q405 212 408 226" fill="#ff9b30"/>
+<path d="M418 146Q470 156 512 180Q516 186 485 185Q522 208 509 210L400 197Z" fill="#fba511"/>
+<path d="M393 47Q398 29 414 25Q417 32 411 40Q431 31 435 38L419 53C450 72 436 106 472 174Q453 215 371 213C299 211 275 167 301 99Q306 41 393 47Z" fill="#ffdc37"/>
+<path d="M466 174Q424 207 383 205Q324 201 302 160Q306 205 374 211Q447 210 468 176Z" fill="#f5a413" stroke="none"/>
+<path d="M411 52Q374 43 354 65M317 177L322 183" stroke="#fff4a3" stroke-width="6"/>
+<path d="M421 65L443 126L450 147L409 198L375 205L354 202L376 172Z" fill="url(#dots)" stroke="none"/>
+<path d="M291 113L266 135L301 142L322 127Z" fill="#ff9e29"/>
+<path d="M276 135L299 133" stroke-width="3"/>
+<path d="M405 98L448 91L452 107L388 122Z" fill="#294439"/>
+<path d="M299 104Q312 77 345 90L350 119L296 125Z" fill="#284437"/>
+<path d="M292 85Q256 87 256 126Q247 128 243 113Q232 104 243 100Q241 80 268 75Z" fill="#fca916"/>
+<g transform="rotate(12 305 109)">
+<use href="#lens" transform="translate(275 110) scale(.89)"/>
+<use href="#lens" transform="translate(350 113)"/>
+</g>
+<path d="M424 142Q428 170 399 172Q368 177 368 143Q368 129 383 119Q390 113 393 126Q405 111 406 125Q428 107 424 142Z" fill="#ffbc18"/>
+<path d="M379 146Q387 159 397 159M401 156L406 153" stroke="#eb9113" stroke-width="3"/>
+<ellipse cx="353" cy="169" rx="14" ry="7" fill="#ff9e41" stroke="none"/>
+<path d="M223 100L201 95M234 80L221 66M221 118L203 124" stroke-width="4.5"/>
+</g></svg>

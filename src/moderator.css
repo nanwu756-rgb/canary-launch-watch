@@ -1,0 +1,45 @@
+.inbox .toolbar,.scope,.scope>div,.counts,.case { display:flex;align-items:center;gap:12px }
+.inbox .room-head .eyebrow {color:var(--accent)}
+.inbox .toolbar,.scope,.scope>div,.counts {flex-wrap:wrap}
+.inbox .toolbar {gap:22px}
+.inbox .scope {padding:18px 23px;border-radius:16px;background:#ffe580;justify-content:space-between;margin-bottom:20px}
+.scope span {font-size:14px}
+.scope .outline {background:#ffffffbd;border-color:transparent}
+.inbox .inbox-grid {display:grid;grid-template-columns: .87fr 1.3fr;gap:22px;align-items:start}
+.inbox .card {min-width:0}
+.inbox .card h2{overflow-wrap:anywhere}
+.inbox article h2{font-size:27px;letter-spacing:-.04em}
+.inbox aside .heading {margin:0 0 7px}
+.inbox .cases{display:grid;gap:10px;margin-top:20px}
+.inbox .case {width:100%;background:white;border-radius:14px;padding:17px 13px;text-align:left;justify-content:flex-start;border:1px solid #e0e5df}
+.case[aria-pressed=true]{background:#fffbee;box-shadow:0 0 0 1px inset var(--ink);border-color:var(--ink)}
+.case:hover{border-color:#7b967f}
+.case i {display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#edf1ec;color:#536159;flex-shrink:0}
+.case:first-child i{background:#ffe57b;color:#523a00}
+.case span {display:grid;gap:5px;min-width:0;margin-right:auto}
+.case small {font-size:13px;color:var(--sub);font-weight:550}
+.case strong {overflow-wrap:anywhere;font-size:16px}
+.case>svg {color:var(--sub);flex-shrink:0}
+.counts {margin:18px 0 9px;padding:15px 17px;background:var(--paper);border-radius:14px;font-size:14px}
+.counts strong {font-size:24px;color:var(--accent)}
+.inbox .note {line-height:1.5}
+.inbox .note svg{flex-shrink:0}
+.inbox fieldset {padding:0;border:none;display:grid;gap:10px;margin:21px 0 18px;font-size:15px}
+.inbox legend,.select-action {font-weight:730;font-size:15px}
+.inbox legend {padding:0;margin-bottom:10px}
+.inbox fieldset label {display:flex;align-items:flex-start;gap:10px}
+.inbox input[type=checkbox]{display:inline-block;margin:2px 0 0;width:18px;height:18px;accent-color:var(--accent);flex-shrink:0;cursor:pointer}
+.inbox select {display:block;border:1px solid var(--line);border-radius:12px;margin-top:7px;width:100%;background:white;padding:12px;font-size:15px}
+.inbox button:disabled{cursor:not-allowed}
+.inbox .card .primary {margin-top:13px}
+.inbox .success,#feedback:not(:empty){margin:0 0 16px}
+.inbox #prompt {margin:10px 0 0}
+.inbox blockquote {margin:20px 0;padding:18px;border-left:4px solid var(--yellow);background:var(--paper);font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.inbox .proof-actions button{white-space:normal}
+.inbox .alert {margin:14px 0}
+@media(max-width:950px){.inbox .inbox-grid {grid-template-columns: .9fr 1.1fr;gap:15px}.inbox .card{padding:20px}.inbox .case {gap:8px}}
+@media(max-width:760px){.inbox .inbox-grid {grid-template-columns:1fr}.inbox .case {padding:10px}.inbox .scope {padding:16px}.inbox .room-head {gap:17px}.inbox .room-head .toolbar {width:100%;justify-content:space-between}.inbox article h2{font-size:22px}.counts{gap:6px}.case strong {font-size:15px}.inbox .card .eyebrow{margin-bottom:8px}.scope>div{gap:8px}.scope span{width:100%}}
+
+
+.inbox #exercise {border:1px solid var(--line);border-radius:12px;padding:12px 15px;font-size:14px;color:var(--accent)}
+.inbox #exercise p {color:var(--muted);margin-top:10px}
